@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nauman Luhar Portfolio — Vertical Nav</title>
+  <!-- Include Tailwind CSS from CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <meta name="description" content="A personal portfolio for Nauman Luhar with a vertical sidebar navigation, built with Tailwind CSS." />
+</head>
+<body class="bg-slate-950 text-slate-100">
+  <div class="flex min-h-screen">
+    <!-- Sidebar navigation -->
+    <aside class="fixed inset-y-0 left-0 w-56 bg-slate-900/95 backdrop-blur-sm border-r border-white/10 p-6 flex flex-col">
+      <a href="#home" class="text-2xl font-semibold mb-8 text-blue-400">Nauman Luhar</a>
+      <nav class="flex-1 space-y-4 text-sm">
+        <a href="#home" class="block py-2 hover:text-blue-400">Home</a>
+        <a href="#about" class="block py-2 hover:text-blue-400">About</a>
+        <a href="#skills" class="block py-2 hover:text-blue-400">Skills</a>
+        <a href="#projects" class="block py-2 hover:text-blue-400">Projects</a>
+        <a href="#contact" class="block py-2 hover:text-blue-400">Contact</a>
+      </nav>
+      <div class="mt-auto text-xs text-slate-400">
+        © <span id="year2"></span> Nauman Luhar
+      </div>
+    </aside>
+    <!-- Main content -->
+    <main class="ml-56 flex-1">
+      <!-- Hero section -->
+      <section id="home" class="min-h-screen flex flex-col justify-center px-8 md:px-16 py-16 bg-gradient-to-r from-slate-900 to-slate-800">
+        <h1 class="text-4xl md:text-5xl font-bold tracking-tight text-blue-400">Nauman Luhar</h1>
+        <p class="mt-4 text-xl text-slate-300 max-w-xl">
+          Full‑stack developer who loves building fast, responsive applications and exploring new web technologies.
+        </p>
+        <div class="mt-6 flex flex-wrap gap-4">
+          <a href="#projects" class="rounded-lg bg-blue-500 px-5 py-2.5 text-sm font-medium text-white hover:bg-blue-400">See my work</a>
+          <a href="#contact" class="rounded-lg bg-white/10 px-5 py-2.5 text-sm ring-1 ring-white/10 hover:bg-white/15">Get in touch</a>
+        </div>
+      </section>
+
+      <!-- About section -->
+      <section id="about" class="px-8 md:px-16 py-16 bg-slate-900">
+        <h2 class="text-3xl font-semibold mb-4 text-blue-300">About Me</h2>
+        <p class="text-slate-300 leading-relaxed max-w-3xl">
+          I’m a developer from Ahmedabad, India, currently pursuing a B.Tech at Silver Oak University. I enjoy solving problems through code and creating intuitive user experiences. When I’m not coding, I’m learning new frameworks or exploring design patterns.
+        </p>
+        <div class="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div class="rounded-2xl bg-slate-800 p-5 ring-1 ring-white/10">
+            <p class="font-medium text-blue-400">Education</p>
+            <p class="mt-1 text-slate-300 text-sm">B.Tech, Silver Oak University</p>
+          </div>
+          <div class="rounded-2xl bg-slate-800 p-5 ring-1 ring-white/10">
+            <p class="font-medium text-blue-400">Passion</p>
+            <p class="mt-1 text-slate-300 text-sm">Full‑stack web development & UI design</p>
+          </div>
+          <div class="rounded-2xl bg-slate-800 p-5 ring-1 ring-white/10">
+            <p class="font-medium text-blue-400">Location</p>
+            <p class="mt-1 text-slate-300 text-sm">Ahmedabad, India</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills section -->
+      <section id="skills" class="px-8 md:px-16 py-16 bg-slate-950">
+        <h2 class="text-3xl font-semibold mb-4 text-blue-300">Skills</h2>
+        <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div class="rounded-xl bg-slate-800 p-5 ring-1 ring-white/10">
+            <p class="font-medium text-blue-400">Frontend</p>
+            <ul class="mt-2 space-y-1 text-sm text-slate-300">
+              <li>HTML5, CSS3</li>
+              <li>Tailwind CSS</li>
+              <li>JavaScript, TypeScript</li>
+            </ul>
+          </div>
+          <div class="rounded-xl bg-slate-800 p-5 ring-1 ring-white/10">
+            <p class="font-medium text-blue-400">Backend</p>
+            <ul class="mt-2 space-y-1 text-sm text-slate-300">
+              <li>Node.js, Express</li>
+              <li>REST APIs</li>
+              <li>Authentication</li>
+            </ul>
+          </div>
+          <div class="rounded-xl bg-slate-800 p-5 ring-1 ring-white/10">
+            <p class="font-medium text-blue-400">Tools & DB</p>
+            <ul class="mt-2 space-y-1 text-sm text-slate-300">
+              <li>MongoDB</li>
+              <li>Git & GitHub</li>
+              <li>VS Code</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects section -->
+      <section id="projects" class="px-8 md:px-16 py-16 bg-slate-900">
+        <h2 class="text-3xl font-semibold mb-4 text-blue-300">Projects</h2>
+        <div class="grid gap-6 md:grid-cols-2">
+          <div class="rounded-2xl bg-slate-800 p-6 ring-1 ring-white/10 hover:bg-slate-700 transition">
+            <h3 class="text-lg font-semibold text-slate-100">Auction Platform Concept</h3>
+            <p class="mt-2 text-sm text-slate-300">A multi‑vendor auction site concept with real‑time bidding and dashboards.</p>
+            <div class="mt-4 flex flex-wrap gap-2 text-xs">
+              <span class="rounded-full bg-white/10 px-3 py-1 ring-1 ring-white/10">Tailwind</span>
+              <span class="rounded-full bg-white/10 px-3 py-1 ring-1 ring-white/10">Node.js</span>
+              <span class="rounded-full bg-white/10 px-3 py-1 ring-1 ring-white/10">WebSockets</span>
+            </div>
+          </div>
+          <div class="rounded-2xl bg-slate-800 p-6 ring-1 ring-white/10 hover:bg-slate-700 transition">
+            <h3 class="text-lg font-semibold text-slate-100">QR Ordering System</h3>
+            <p class="mt-2 text-sm text-slate-300">Scan a QR code, browse menus and place orders in cafés.</p>
+            <div class="mt-4 flex flex-wrap gap-2 text-xs">
+              <span class="rounded-full bg-white/10 px-3 py-1 ring-1 ring-white/10">HTML</span>
+              <span class="rounded-full bg-white/10 px-3 py-1 ring-1 ring-white/10">Tailwind</span>
+            </div>
+          </div>
+          <div class="rounded-2xl bg-slate-800 p-6 ring-1 ring-white/10 hover:bg-slate-700 transition">
+            <h3 class="text-lg font-semibold text-slate-100">Portfolio Website</h3>
+            <p class="mt-2 text-sm text-slate-300">This website, showcasing my work and contact information.</p>
+            <div class="mt-4 flex flex-wrap gap-2 text-xs">
+              <span class="rounded-full bg-white/10 px-3 py-1 ring-1 ring-white/10">HTML</span>
+              <span class="rounded-full bg-white/10 px-3 py-1 ring-1 ring-white/10">Tailwind</span>
+            </div>
+          </div>
+          <div class="rounded-2xl bg-slate-800 p-6 ring-1 ring-white/10 hover:bg-slate-700 transition">
+            <h3 class="text-lg font-semibold text-slate-100">REST API Mini Project</h3>
+            <p class="mt-2 text-sm text-slate-300">A small project demonstrating CRUD operations and authentication.</p>
+            <div class="mt-4 flex flex-wrap gap-2 text-xs">
+              <span class="rounded-full bg-white/10 px-3 py-1 ring-1 ring-white/10">Node.js</span>
+              <span class="rounded-full bg-white/10 px-3 py-1 ring-1 ring-white/10">MongoDB</span>
+              <span class="rounded-full bg-white/10 px-3 py-1 ring-1 ring-white/10">REST</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact section -->
+      <section id="contact" class="px-8 md:px-16 py-16 bg-slate-950">
+        <h2 class="text-3xl font-semibold mb-4 text-blue-300">Contact</h2>
+        <p class="text-slate-300 mb-4">Feel free to reach out if you’d like to collaborate or just say hello!</p>
+        <div class="grid gap-6 md:grid-cols-2">
+          <div class="rounded-2xl bg-slate-800 p-6 ring-1 ring-white/10">
+            <p class="text-sm text-slate-400">Email</p>
+            <p class="mt-1 text-sm text-slate-200">Nauman@gmail.com</p>
+            <p class="mt-4 text-sm text-slate-400">Phone</p>
+            <p class="mt-1 text-sm text-slate-200">+91‑98765 43210</p>
+            <p class="mt-4 text-sm text-slate-400">Location</p>
+            <p class="mt-1 text-sm text-slate-200">Ahmedabad, India</p>
+          </div>
+          <form class="rounded-2xl bg-slate-800 p-6 ring-1 ring-white/10" onsubmit="return handleSubmit(event)">
+            <label class="block text-sm text-slate-400">Full Name</label>
+            <input required class="mt-2 w-full rounded-lg bg-slate-900 px-4 py-3 text-sm text-white ring-1 ring-white/10 outline-none focus:ring-2 focus:ring-blue-500" placeholder="Enter your name" />
+            <label class="mt-4 block text-sm text-slate-400">Email</label>
+            <input required type="email" class="mt-2 w-full rounded-lg bg-slate-900 px-4 py-3 text-sm text-white ring-1 ring-white/10 outline-none focus:ring-2 focus:ring-blue-500" placeholder="Enter your email" />
+            <label class="mt-4 block text-sm text-slate-400">Message</label>
+            <textarea required rows="4" class="mt-2 w-full rounded-lg bg-slate-900 px-4 py-3 text-sm text-white ring-1 ring-white/10 outline-none focus:ring-2 focus:ring-blue-500" placeholder="Write your message..."></textarea>
+            <button class="mt-5 w-full rounded-lg bg-blue-500 px-4 py-3 text-sm font-medium text-white hover:bg-blue-400">Send</button>
+            <p id="formMsg2" class="mt-3 text-xs text-slate-400"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script>
+    // Set current year in sidebar
+    document.getElementById('year2').textContent = new Date().getFullYear();
+    function handleSubmit(e) {
+      e.preventDefault();
+      const msg = document.getElementById('formMsg2');
+      msg.textContent = 'Message sent (demo). Feel free to replace this with a real backend.';
+      e.target.reset();
+      return false;
+    }
+  </script>
+</body>
+</html>
